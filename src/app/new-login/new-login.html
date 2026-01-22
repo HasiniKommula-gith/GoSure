@@ -1,0 +1,107 @@
+<div class="auth-master-root">
+  <div class="theme-aware-mesh"></div>
+
+  <div class="auth-main-layout">
+    <aside class="auth-side-panel">
+      <div class="glass-auth-card">
+        @if (!showEmailForm) {
+          <div class="brand-logo-dock">
+            <img
+              src="https://gosure.ai/images/img/Gosure-logo-1.png"
+              alt="GoSure.ai"
+              class="brand-img"
+            />
+          </div>
+          <div class="branding-neural-icon">
+            <div class="orbit-spinner"></div>
+            <span class="central-glyph">G</span>
+          </div>
+
+          <div class="auth-view-content">
+            <header class="header-group">
+              <h1 class="master-title">Insurance & Risk Management</h1>
+              <p class="accent-sub">Enhanced Digital Experience</p>
+            </header>
+
+            <div class="action-stack">
+              <button
+                pButton
+                icon="pi pi-google"
+                label="Continue with Google"
+                class="google-btn login-btn-shared"
+              ></button>
+
+              <div class="social-row">
+                <button
+                  pButton
+                  icon="pi pi-github"
+                  class="p-button-outlined dark-ghost-btn login-btn-shared"
+                ></button>
+                <button
+                  pButton
+                  icon="pi pi-apple"
+                  class="p-button-outlined dark-ghost-btn login-btn-shared"
+                ></button>
+              </div>
+
+              <div class="divider"><span>OR</span></div>
+
+              <div class="form-group">
+                <input
+                  pInputText
+                  type="email"
+                  placeholder="name@company.com"
+                  class="pro-themed-input"
+                />
+                <button
+                  pButton
+                  label="Continue with Email"
+                  class="p-button-success login-cta-btn login-btn-shared"
+                  (click)="toggleView()"
+                ></button>
+              </div>
+            </div>
+            <footer class="legal-disclaimer">
+              By continuing, you agree to our <a href="#">Terms</a> and
+              <a href="#">Privacy Policy</a>.
+            </footer>
+          </div>
+        } @else {
+          <div class="auth-view-content">
+            <div class="imported-form-container">
+              <app-login></app-login>
+            </div>
+
+            <div class="back-nav-container">
+              <button
+                pButton
+                label="Back to methods"
+                icon="pi pi-arrow-left"
+                class="p-button-text back-btn"
+                (click)="toggleView()"
+              ></button>
+            </div>
+          </div>
+        }
+      </div>
+    </aside>
+
+    <main class="carousel-side-panel">
+      <p-carousel
+        [value]="slides"
+        [numVisible]="1"
+        [numScroll]="1"
+        [circular]="true"
+        [autoplayInterval]="5000"
+      >
+        <ng-template let-slide pTemplate="item">
+          <div class="carousel-viewport">
+            <div class="image-box">
+              <img [src]="slide.img" class="full-scale-screenshot" alt="Platform Screenshot" />
+            </div>
+          </div>
+        </ng-template>
+      </p-carousel>
+    </main>
+  </div>
+</div>

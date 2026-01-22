@@ -1,0 +1,74 @@
+.viewport-container {
+  display: flex;
+  width: 100vw;
+  min-height: 100vh;
+  background-color: var(--p-content-background);
+  padding: 40px 20px;
+  box-sizing: border-box;
+  transition: background-color 0.3s ease;
+}
+
+.dashboard-card {
+  background: var(--p-content-background);
+  width: 100%;
+  max-width: 750px;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  padding: 40px;
+  border: 1px solid var(--p-content-border-color);
+}
+
+.card-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.mini-logo {
+  height: 40px;
+  margin-bottom: 10px;
+}
+
+:host ::ng-deep .p-datatable .p-datatable-thead > tr > th {
+  background: var(--p-datatable-header-cell-background) !important;
+  color: var(--p-text-muted-color) !important;
+  font-size: 0.8rem;
+  padding: 12px;
+  border-bottom: 2px solid var(--p-content-border-color);
+}
+
+:host ::ng-deep .p-datatable .p-datatable-tbody > tr > td {
+  padding: 15px 12px;
+  background: transparent !important;
+  border-bottom: 1px solid var(--p-content-border-color);
+  color: var(--p-text-color);
+  font-size: 0.9rem;
+  vertical-align: top;
+}
+
+.key-cell {
+  font-weight: 600;
+
+  color: var(--p-text-color);
+}
+
+.token-wrap {
+  width: 100%;
+  word-break: break-all;
+  white-space: normal;
+
+  background: var(--p-inputtext-background);
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid var(--p-content-border-color);
+  font-family: 'Courier New', monospace;
+  font-size: 0.82rem;
+  color: var(--p-text-muted-color);
+  line-height: 1.5;
+}
+
+.card-footer {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
